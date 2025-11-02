@@ -9,7 +9,7 @@ const Counterredux=()=>{
      
     return(
         <div>
-            <h1 data-testid="count">count:{count}</h1>
+            <h1 data-testid="count">counter:{count}</h1>
             <button data-testid="Incrementbutton" type="button" onClick={()=>dispatch(increment())}>Increament</button>
              <button data-testid="Decrementbutton" type="button" onClick={()=>dispatch(decrement())}>Decreament</button>
         </div>
